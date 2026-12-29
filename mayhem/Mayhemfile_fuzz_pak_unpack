@@ -1,0 +1,9 @@
+project: savantenvs/chrome-pak-customizer
+target: fuzz_pak_unpack
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pak_unpack/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pak_unpack
+    libfuzzer: true
+    timeout: 5
